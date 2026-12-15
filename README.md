@@ -1,5 +1,7 @@
 # Forma · 程序化壁纸工作室
 
+**[在线使用 Forma](https://clamisabish.github.io/Forma/)** · [下载离线版](https://github.com/clamisabish/Forma/raw/refs/heads/main/Forma.html)
+
 **直接双击 [Forma.html](Forma.html) 即可使用。** 推荐使用开启硬件加速的 Chrome 或 Edge。单文件已内嵌应用代码、样式和界面图标，无需安装、登录或联网。壁纸在浏览器内由数学曲面和着色器绘制。
 
 [六张 4K 输出](examples/) · [引擎与架构](docs/architecture.md) · [实测与限制](docs/testing.md)
@@ -91,6 +93,8 @@ pnpm test
 ```
 
 build 先执行 TypeScript 检查，再生成适合静态服务器的 dist 目录，同时更新可直接打开的 Forma.html。修改源码后要重新 build 才会更新单文件。preview 用于查看生产构建。测试使用本机 Chrome，运行方式详见[测试文档](docs/testing.md)。
+
+更新 `main` 分支的 `Forma.html` 后，GitHub Actions 会自动将该文件作为站点首页发布到 GitHub Pages。在线版和本地文件的收藏、历史及预设各自保存在浏览器中，互不共享。
 
 ## 输出与设备限制
 
