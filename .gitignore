@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+test-output/
+*.log
+/Forma-project.zip
+.env
+.env.*
+!.env.example
